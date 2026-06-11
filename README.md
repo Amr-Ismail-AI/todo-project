@@ -8,6 +8,10 @@ A sleek, dynamic, and interactive Project Management and Task Tracking web appli
 * 🔗 **Live Website:** [Project Management Live Site](https://todo-project-with-maxmillian.netlify.app/)
 * 📁 **GitHub Repository:** [Source Code](https://github.com/Amr-Ismail-AI/todo-project)
 
+* ## 📸 Preview
+<img width="1580" height="743" alt="WhatsApp Image 2026-06-11 at 5 56 09 PM" src="https://github.com/user-attachments/assets/2961f29a-fc47-4a14-a92b-0b5593383afa" />
+
+
 ---
 
 ## 💻 Tech Stack

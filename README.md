@@ -46,6 +46,19 @@ Expanding my knowledge towards becoming a Full-Stack Developer, this project foc
 
 To run this project locally on your machine, execute the following steps:
 
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/Amr-Ismail-AI/todo-project.git](https://github.com/Amr-Ismail-AI/todo-project.git)
+---
+
+## 👨‍💻 Connect with Me
+
+Frontend Developer building clean, responsive user interfaces with React.js and modern JavaScript. Focused on continuous learning, clean code practices, and scalable real-world projects.
+
+| Platform | Link |
+| :--- | :--- |
+| 🌐 **Personal Portfolio** | [amr-ismail.netlify.app](https://amr-ismail.netlify.app/) |
+| 💼 **LinkedIn** | [Amr Ismail](https://www.linkedin.com/in/-amr-ismail/) |
+| 🐙 **GitHub Profile** | [Amr-Ismail-AI](https://github.com/Amr-Ismail-AI) |
+| 💬 **WhatsApp** | [Direct Message (+201121748735)](https://api.whatsapp.com/send?phone=201121748735) |
+| 📸 **Instagram** | [@amr_ismail_n](https://www.instagram.com/amr_ismail_n/) |
+| 🔵 **Facebook** | [Amr Ismail](https://www.facebook.com/amrmohammad.n3r/) |
+
+---
